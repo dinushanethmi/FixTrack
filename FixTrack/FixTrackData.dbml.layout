@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="FixTrackData">
+  <DataContextMoniker Name="/FixTrackDataDataContext" />
+  <nestedChildShapes>
+    <classShape Id="ff25311b-8296-442d-8e20-c0212d4b2769" absoluteBounds="2.625, 1.5, 2, 1.9631982421875">
+      <DataClassMoniker Name="/FixTrackDataDataContext/User" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b1898521-2fc3-4247-b84f-49366694782b" absoluteBounds="2.64, 1.96, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="58b896de-c2ba-4135-b976-eb283d8ce5d1" absoluteBounds="4.5, 3.625, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/FixTrackDataDataContext/Customer" />
+      <nestedChildShapes>
+        <elementListCompartment Id="224899a2-f7cf-4a0c-ba5b-d2878b1dbd58" absoluteBounds="4.5150000000000006, 4.085, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(3.5624995 : 3.4631982421875); (3.5624995 : 4.70274983723958); (4.5 : 4.70274983723958)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/FixTrackDataDataContext/User/User_Customer" />
+      <nodes>
+        <classShapeMoniker Id="ff25311b-8296-442d-8e20-c0212d4b2769" />
+        <classShapeMoniker Id="58b896de-c2ba-4135-b976-eb283d8ce5d1" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="577ce59b-7aaa-4979-897d-1d7088b35b17" absoluteBounds="0.5, 1.125, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/FixTrackDataDataContext/Device" />
+      <nestedChildShapes>
+        <elementListCompartment Id="74cbc248-0a13-4dd0-a262-f307c4b97e92" absoluteBounds="0.51500000000000012, 1.585, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(4.5 : 4.13262241861979); (3.64583283333333 : 4.13262241861979 : JumpStart); (3.47916616666667 : 4.13262241861979 : JumpEnd); (1.5 : 4.13262241861979); (1.5 : 3.47280110677083)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/FixTrackDataDataContext/Customer/Customer_Device" />
+      <nodes>
+        <classShapeMoniker Id="58b896de-c2ba-4135-b976-eb283d8ce5d1" />
+        <classShapeMoniker Id="577ce59b-7aaa-4979-897d-1d7088b35b17" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="807eb020-6c08-4f18-8f13-301f5a5f4599" absoluteBounds="5, 1, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/FixTrackDataDataContext/RepairJob" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7b62ebd2-d531-496d-b493-1c6733b6326f" absoluteBounds="5.015, 1.46, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.5 : 1.28125); (5 : 1.28125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/FixTrackDataDataContext/Device/Device_RepairJob" />
+      <nodes>
+        <classShapeMoniker Id="577ce59b-7aaa-4979-897d-1d7088b35b17" />
+        <classShapeMoniker Id="807eb020-6c08-4f18-8f13-301f5a5f4599" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
